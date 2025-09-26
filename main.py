@@ -59,7 +59,7 @@ async def chat(chat_request: ChatReq):
 
   # Creiamo la run per l'assistente
   run = client.beta.threads.runs.create(thread_id=thread_id,
-                                        assistant_id=assistant_id)
+                                        assistant_id=ASSISTANT_ID)
   
   end = False
 
